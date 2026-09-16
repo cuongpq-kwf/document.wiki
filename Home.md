@@ -1,6 +1,6 @@
 # Giải pháp thiết bộ meeting phòng họp Logitech GROUP
 
-![alt](https://anphat.com.vn/media/product/31393_conferencecam_group.png)
+![logitech-group](https://resource.logitech.com/content/dam/logitech/en/products/video-conferencing/group-conferencecam/gallery/group-gallery-1.png)
 
 Chi tiết về bộ sản phẩm Logitech GROUP giúp tôi. Nhất là phần kết nối như nào   
 Bộ **Logitech GROUP** là hệ thống hội nghị truyền hình dành cho phòng họp vừa–lớn. Điểm quan trọng nhất cần hiểu là: **Camera và loa/micro không cắm trực tiếp vào máy tính. Tất cả đi qua HUB trung tâm, rồi HUB chỉ dùng 1 cổng USB để nối với máy tính.**   
